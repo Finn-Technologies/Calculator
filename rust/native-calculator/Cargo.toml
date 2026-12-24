@@ -5,7 +5,7 @@ edition = "2021"
 publish = false
 
 [dependencies]
-finn-native = { path = "../../../FinnOS-SDK/rust/native" }
+finn-calculator = { path = "../apps/calculator" }
 
 [workspace]
 resolver = "2"

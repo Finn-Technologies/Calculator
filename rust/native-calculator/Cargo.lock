@@ -332,10 +332,17 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "4bdf85a5bc8b49a7a104626cda0d7687a65acf630529b5486b88f92a0d1160c1"
 
 [[package]]
+name = "finn-calculator"
+version = "0.1.0"
+dependencies = [
+ "finn-native",
+]
+
+[[package]]
 name = "finn-calculator-native"
 version = "0.0.4-dev"
 dependencies = [
- "finn-native",
+ "finn-calculator",
 ]
 
 [[package]]
@@ -345,6 +352,7 @@ dependencies = [
  "resvg",
  "rustybuzz",
  "smithay-client-toolkit",
+ "smithay-clipboard",
  "softbuffer",
  "wayland-backend",
  "wayland-client",
@@ -1337,6 +1345,17 @@ dependencies = [
  "wayland-protocols-wlr",
  "wayland-scanner",
  "xkeysym",
+]
+
+[[package]]
+name = "smithay-clipboard"
+version = "0.7.2"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "cc8216eec463674a0e90f29e0ae41a4db573ec5b56b1c6c1c71615d249b6d846"
+dependencies = [
+ "libc",
+ "smithay-client-toolkit",
+ "wayland-backend",
 ]
 
 [[package]]
