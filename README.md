@@ -16,3 +16,13 @@ Standalone FinnOS glass calculator built on `finn-ui` (`GlassWindow`, `WindowCon
 cargo test --manifest-path Cargo.toml
 cargo build --release
 ```
+
+## Native client review
+
+This branch contains a separate Wayland client under `rust/native-calculator`.
+Check out the local FinnOS-SDK branch `codex/rust-settings-parity` at
+`40f0bc9` alongside this checkout. Run
+`cargo test --locked --manifest-path rust/native-calculator/Cargo.toml` or
+`cargo run --locked --manifest-path rust/native-calculator/Cargo.toml`.
+The existing workspace and its published SDK pin are unchanged.
+This preview still needs desktop integration, accessibility and localization verification.
