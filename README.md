@@ -11,8 +11,10 @@ system Calculator installed.
 - Ctrl+S toggles scientific controls with radians or degrees. The window requests
   560 logical pixels in scientific mode and 380 in standard mode. A compositor
   can retain the current size.
-- Ctrl+H shows the last 50 successful calculations. Page Up and Page Down
-  move through the list. Selecting a result recalls it.
+- Press equals again to reuse the outermost binary operation and its evaluated
+  right operand. For example, 2 + 3 × 4 gives 14, then 26.
+- Ctrl+H shows the last 50 calculations. Page Up and Page Down move through
+  the list. Select a successful result to recall it. Error rows are read-only.
 - MC, MR, M+ and M− operate on an in-memory register. AC preserves memory.
 - Ctrl+C or Copy offers the entire readout on a Wayland seat with a data
   device. The control is inactive without that capability.
