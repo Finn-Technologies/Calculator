@@ -31,5 +31,5 @@ The separate production calculator still needs parity checks for arithmetic
 semantics, localization, accessibility and desktop integration.
 
 This local review branch expects the sibling FinnOS-SDK checkout at
-`08d0fa4` on `codex/rust-settings-parity`. Switch the path dependency to
+`2160be1` on `codex/rust-settings-parity`. Switch the path dependency to
 a published SDK revision before distributing the component.
