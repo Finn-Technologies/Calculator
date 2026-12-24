@@ -21,8 +21,13 @@ cargo build --release
 
 This branch contains a separate Wayland client under `rust/native-calculator`.
 Check out the local FinnOS-SDK branch `codex/rust-settings-parity` at
-`40f0bc9` alongside this checkout. Run
+`35a8863` alongside this checkout. Run
 `cargo test --locked --manifest-path rust/native-calculator/Cargo.toml` or
 `cargo run --locked --manifest-path rust/native-calculator/Cargo.toml`.
 The existing workspace and its published SDK pin are unchanged.
 This preview still needs desktop integration, accessibility and localization verification.
+
+The native calculator supports memory clear, recall, add and subtract.
+Memory survives clearing an expression and rejects overflow. Long entries
+keep the rightmost operand visible. Clipboard and repeated equals still
+need parity checks with the installed client.
