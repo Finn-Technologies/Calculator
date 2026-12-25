@@ -341,6 +341,7 @@ dependencies = [
 [[package]]
 name = "finn-native"
 version = "0.0.4-dev"
+source = "git+https://github.com/Finn-Technologies/FinnOS-SDK?rev=2160be198d3241ec7c64f97756c22450630818e1#2160be198d3241ec7c64f97756c22450630818e1"
 dependencies = [
  "resvg",
  "rustybuzz",

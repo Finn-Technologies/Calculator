@@ -32,6 +32,7 @@ The test owns a private headless seat and checks actual clipboard transfers.
 The separate production calculator still needs parity checks for arithmetic
 semantics, localization, accessibility and desktop integration.
 
-This local review branch expects the sibling FinnOS-SDK checkout at
-`2160be1` on `codex/rust-settings-parity`. Switch the path dependency to
-a published SDK revision before distributing the component.
+Both workspaces pin the published FinnOS-SDK revision in Cargo.
+Run `cargo build --locked --manifest-path rust/native-calculator/Cargo.toml`
+for the review binary. After fetching dependencies, add `--offline` to build
+without network access.
